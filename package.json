@@ -1,0 +1,16 @@
+{
+  "name": "verde-futuro",
+  "version": "1.0.0",
+  "description": "Sitio web sobre gestión de basura y arborización",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "build": "echo 'No build process needed'"
+  },
+  "dependencies": {
+    "three": "^0.128.0"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
